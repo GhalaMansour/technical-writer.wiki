@@ -1,5 +1,6 @@
 # Task oriented
-## +/ Addition is a mathematical operation based on the idea of ​​joining two groups of things into one group
+## +/ Addition 
+is a mathematical operation based on the idea of ​​joining two groups of things into one group
 
 1.Click the number you want
 
@@ -9,7 +10,8 @@
 
 4.Click the equal sign (=) to display the result of the calculation.
 
-## -/ Subtraction is the opposite of addition, which is the difference between two numbers and its result can be a negative number
+## -/ Subtraction
+ is the opposite of addition, which is the difference between two numbers and its result can be a negative number
 
 1.Click the number you want
 
@@ -38,7 +40,7 @@
 
 2- Enter the symbol (/)
 
-3- Enter the second Qurm
+3- Enter the second number
 
 4- If you want to repeat the process more than once, repeat the previous two processes.
 
@@ -46,7 +48,7 @@
 
 6- If you divide by the number zero, an error will appear, as the machine does not accept division by zero
 
-##### AC 
+## AC 
 
 AC clears the calculator and resets any functions , The memory has to be cleared by pressing Min after AC.
 
