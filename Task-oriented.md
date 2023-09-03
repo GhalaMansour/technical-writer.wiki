@@ -1,4 +1,4 @@
-# Task oriented
+# To use the calculator , you can follow these steps:
 ## +/ Addition 
 is a mathematical operation based on the idea of ​​joining two groups of things into one group
 
