@@ -4,5 +4,5 @@
 
 | table of Contents | link of pages |
  --- | --- 
-| calculator (functional) | ![functional](https://github.com/GhalaMansour/technical-writer/wiki/2#use-calculator-on-iphone) |
-| calculator (Task oriented ) ||
+| calculator (functional) | [functional](#use-calculator-on-iphone) |
+| calculator (Task oriented ) |[Task oriented]()|
