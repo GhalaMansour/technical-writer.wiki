@@ -1,21 +1,56 @@
 # Task oriented
-1.Locate the Calculator app: On your iPhone, look for the Calculator app icon. It is a standard app that comes pre-installed on all iPhones and is usually found on the home screen or in the Utilities folder.
+## +/ Addition is a mathematical operation based on the idea of ​​joining two groups of things into one group
 
-2.Open the Calculator app: Tap on the Calculator app icon to open it. The calculator interface will appear on the screen.
+1.Click the number you want
 
-3.Perform basic calculations: The calculator app provides a standard set of buttons for performing basic arithmetic operations such as addition, subtraction, multiplication, and division. Press the buttons corresponding to the numbers and operations you want to perform. The calculator will display the result as you enter the numbers and operations.
+2.Choose the addition operation and its symbol +
 
-4.Use additional functions: The iPhone calculator also offers additional functions beyond basic arithmetic. You can access these functions by swiping left or right on the calculator screen. Some of the common additional functions include:
+3.Choose the second number you want to add to the first number
 
-* Memory functions: The calculator app allows you to store numbers in memory for later use. You can use the "M+" button to add the displayed number to memory, and the "MR" button to recall the number from memory.
+4.Click the equal sign (=) to display the result of the calculation.
 
-* Percentage calculations: To calculate percentages, you can use the "%" button. For example, to calculate 20% of a number, enter the number, press "%", and the calculator will display the result.
+## -/ Subtraction is the opposite of addition, which is the difference between two numbers and its result can be a negative number
 
-* Scientific functions: Swipe left or right on the calculator screen to access more advanced functions, such as square root, exponentiation, trigonometric functions, logarithms, etc. These functions vary depending on the iPhone model and iOS version.
+1.Click the number you want
 
-5.Clear the calculator: To clear the calculator and start a new calculation, you can either press the "C" or "AC" button. The "C" button clears the current entry, while "AC" clears the entire calculation.
+2.Choose the Subtraction operation and its symbol -
 
-6.Adjust settings: The iPhone calculator app also provides some settings that you can customize. To access the settings, open the Calculator app, then tap the "..." (more) button on the top left corner of the screen. From there, you can adjust options like the scientific mode, haptic feedback, and more.
+3.Choose the second number you want to add to the first number
+
+4.Click the equal sign (=) to display the result of the calculation.
+
+## multiplication
+
+1- Enter the first number
+
+2- Enter the symbol (x)
+
+3- Enter the second number
+
+4- If you want to repeat the process more than once, repeat the previous two processes.
+
+5- Click on the symbol (=) to display the result
+
+
+## Division process
+
+1- Enter the first number
+
+2- Enter the symbol (/)
+
+3- Enter the second Qurm
+
+4- If you want to repeat the process more than once, repeat the previous two processes.
+
+5- Click on the symbol (=) to display the result
+
+6- If you divide by the number zero, an error will appear, as the machine does not accept division by zero
+
+##### AC 
+
+AC clears the calculator and resets any functions , The memory has to be cleared by pressing Min after AC.
+
+1. When you want to delete all results, press the button
 
 That's it! You can now use the calculator app on your iPhone to perform various calculations, from basic arithmetic to more advanced functions.
 
