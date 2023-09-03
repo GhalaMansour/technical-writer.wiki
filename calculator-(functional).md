@@ -6,7 +6,6 @@ In the Calculator application, you can perform basic calculations using a standa
 
 
 
-![Calculator image](C:\Users\96656\Downloads\WhatsApp Image 2023-09-03 at 9.42.16 AM.jpeg)
+![Calculator image](https://github.com/GhalaMansour/technical-writer/blob/main/WhatsApp%20Image%202023-09-03%20at%209.42.16%20AM.jpeg)
 
 
-[Email me](mailto:ghala.m.mansour@gmail.com)
