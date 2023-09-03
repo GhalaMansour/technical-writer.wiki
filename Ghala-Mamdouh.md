@@ -1,8 +1,8 @@
 Welcome to the technical-writer wiki!
 
-# Welcome Ghala Mansour
-## GOOD MORNING
-###### 9ba7 al5er!
+# Use Calculator on iPhone
+In the Calculator application, you can perform basic calculations using a standard calculator. Or use a scientific calculator for exponential, logarithmic, and trigonometric functions.
+
 
 | xhgh | yjhb |
  --- | --- 
