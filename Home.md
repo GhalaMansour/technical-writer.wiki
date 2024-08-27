@@ -11,4 +11,3 @@ Welcome to the technical-writer wiki!
 
 
 
-[Email us](mailto:s444007247@st.uqu.edu.sa)
